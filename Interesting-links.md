@@ -5,5 +5,9 @@ Below is a list of interesting / important links:
  - [5 types model](https://monax.io/docs/tutorials/solidity/solidity_1_the_five_types_model/), vital tutorial on architecture and design of a modular multi contract deployment using the Solidity language - by Monax & Eris Technologies, a fork of the Ethereum network targeting private blockchain market. Plenty more excellent resource's on [Monax's website](https://monax.io/docs/tutorials/solidity).
  - [Solidity Common Patterns](http://solidity.readthedocs.io/en/develop/common-patterns.html)
 
+Tools:
+ - [Solidity Online Compiler](https://ethereum.github.io/browser-solidity)
+
 Courses, certs, etc
- - http://digitalcurrency.unic.ac.cy/free-introductory-mooc/
+ - [Free Massive Open Online Course](http://digitalcurrency.unic.ac.cy/free-introductory-mooc/)
+ - [Coursera: cryptocurrency](https://www.coursera.org/learn/cryptocurrency) (for the finance heads)
